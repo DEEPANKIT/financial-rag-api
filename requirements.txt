@@ -1,0 +1,49 @@
+# Updated requirements.txt - Python 3.12 + Windows compatible
+# Core FastAPI and web framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+python-dotenv==1.0.0
+aiofiles==23.2.0
+httpx==0.25.2
+
+# LangChain and LLM integration
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-community==0.0.10
+tiktoken==0.5.2
+
+# Vector database and embeddings
+chromadb==0.4.22
+sentence-transformers==2.2.2
+
+# Data processing and analysis
+pandas==2.1.4
+numpy>=1.24.0,<2.0.0
+openpyxl==3.1.2
+
+# Document processing
+PyPDF2==3.0.1
+python-docx==1.1.0
+pdfplumber==0.10.3
+camelot-py==0.11.0
+
+# Frontend
+streamlit==1.29.0
+
+# Data validation and serialization
+pydantic==2.5.0
+
+# Visualization
+plotly==5.17.0
+
+# Database - MongoDB
+pymongo==4.6.1
+motor==3.3.2
+
+# Additional utilities
+python-dateutil>=2.8.0
+pytz>=2023.3
+
+# Ghostscript is required for Camelot on Windows. Install separately if not present.
+# pip does not install Ghostscript; download from https://ghostscript.com/download/gsdnld.html

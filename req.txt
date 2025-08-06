@@ -1,0 +1,24 @@
+# Updated requirements.txt - Python 3.12 + Windows compatible
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-community==0.0.10
+chromadb==0.4.22
+sentence-transformers==2.2.2
+pandas==2.1.4
+numpy>=1.24.0,<2.0.0
+python-multipart==0.0.6
+python-dotenv==1.0.0
+PyPDF2==3.0.1
+python-docx==1.1.0
+openpyxl==3.1.2
+streamlit==1.29.0
+pydantic==2.5.0
+tiktoken==0.5.2
+aiofiles==23.2.0
+httpx==0.25.2
+pdfplumber==0.10.3
+camelot-py==0.11.0
+# Ghostscript is required for Camelot on Windows. Install separately if not present.
+# pip does not install Ghostscript; download from https://ghostscript.com/download/gsdnld.html

@@ -1,0 +1,4 @@
+[runner]
+# Use "legacy" serialization to disable aggressive data masking (the '****' issue).
+# This is the recommended fix for displaying financial data without modification.
+dataFrameSerialization = "legacy" 
